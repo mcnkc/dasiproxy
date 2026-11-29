@@ -1,5 +1,7 @@
 # dasiiproxy v2
 > https://github.com/mcnkc/dasiproxyv3 yeni versiyonu
+
+
 node.js ile yazılmış basit bir reverse proxy. aynı sunucuda- çalışan birden fazla siteyi (domain başına bir port) tek yerden yönetmek için yapıldı. üstüne rate limit, ip yasaklama, mini firewall ve bir yönetim paneli de ekli.
 
 cloudflare arkasında çalışacak şekilde tasarlandı. bunu aşağıda ayrıca yazdım, kurmadan önce bir göz at.
